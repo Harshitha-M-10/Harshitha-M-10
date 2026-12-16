@@ -7,9 +7,7 @@ I’m currently learning React.js, Advanced Java and SpringBoot.
 My most used tools are Eclipse IDE, VSCode and Editplus.
 I'm working on few projects and my favourite is TravelNest.
 
-⚡Fun Fact:
-I love dancing, coffee and exploring new things. Balancing creativity with technology! 
-Video editing enthusiast where i turn my ideas into visuals!
+⚡Fun Fact: I love dancing, coffee and exploring new things. A creative soul balancing technology and art, with interest in video editing and turning ideas into visuals🎬.
 
 
 mailid: harshithmuniraj86@gmail.com
