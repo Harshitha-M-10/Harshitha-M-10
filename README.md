@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**Harshitha-M-10/Harshitha-M-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Harshitha, a Full Stack Developer in India.
+I design and build whatever i can imagine.
+My main tech stacks are Java, SQL, HTML, CSS, JavaScript.
+🌱 I’m currently learning React.js, Advanced Java and SpringBoot.
+My most used tools are Eclipse IDE, VSCode and Editplus.
+I'm working on several projects and have completed one, called TravelNest.
 
-Here are some ideas to get you started:
+⚡Fun Fact:
+I love dancing, coffee and exploring new things. Balancing creativity with technology! 💜
+🎬Video editing enthusiast where i turn my ideas into visuals!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+mailid: harshithmuniraj86@gmail.com
